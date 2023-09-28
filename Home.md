@@ -95,12 +95,11 @@ By combining fixed-point arithmetic and software-based floating-point libraries,
 | -------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | model size           | any size (available for extremely large model)               | small/limited (due to the cost of ZKP generation)            |
 | validity proof       | fraud proof                                                  | zero-knowledge proof (ZKP)                                   |
-| training support* | √                                                            | ×                                                            |
 | requirement          | Any PC with CPU/GPU                                          | Large memory for ZK circuit                                  |
 | Finality             | Delay for challenge period                                   | No delays                                                    |
 | service cost         | low (inference and training can be conducted in native environment) | extremely high (generating a ZKP for ML inference is extremely high) |
 | security             | crypto-economic incentives for security                      | cryptographic security                                       |
 
-*: Within the current OPML framework, our primary focus lies on the inference of ML models, allowing for efficient and secure model computations. However, it is essential to highlight that our framework also supports the training process, making it a versatile solution for various machine learning tasks.
+OPML for training: Within the current OPML framework, our primary focus lies on the inference of ML models, allowing for efficient and secure model computations. However, it is essential to highlight that our framework also supports the training process, making it a versatile solution for various machine learning tasks.
 
 Note that OPML is still under development. If you are interested in becoming part of this exciting initiative and contributing to the OPML project, please do not hesitate to reach out to us.
